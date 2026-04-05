@@ -1,0 +1,96 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv311/
+.venv411*/
+env/
+venv/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Data files (IMPORTANT)
+# =========================
+data/raw/
+data/interim/
+
+# Optional: ignore processed if large
+# data/processed/
+
+# =========================
+# Model artifacts
+# =========================
+*.pkl
+*.joblib
+*.model
+
+# =========================
+# Outputs / generated files
+# =========================
+reports/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# =========================
+# Temporary / cache
+# =========================
+.cache/
+*.tmp
+
+# =========================
+# Large files
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# =========================
+# Coverage / testing
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# Pytest
+# =========================
+.pytest_cache/
+
+# =========================
+# Distribution / packaging
+# =========================
+build/
+dist/
+*.egg-info/
